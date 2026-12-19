@@ -1,5 +1,3 @@
-# Large Language Model-Driven Interactive Coordinated Scheduling for Integrated Port Energy Systems
-
-This repository contains the supplementary material for the above paper.
+# Large Language Model-Assisted Scheduling Decision for Modularly Configurable Port Integrated Energy Systems
 
 [View the supplementary material (PDF)](Supplementary_Material.pdf)
